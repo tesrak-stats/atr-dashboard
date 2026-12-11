@@ -1,11 +1,8 @@
 {
-  "2026-12-01": {
-    "phase1_failures": []
-  },
-  "2026-12-02": {
-    "phase1_failures": []
-  },
   "2026-12-04": {
+    "phase1_failures": []
+  },
+  "2026-12-11": {
     "phase1_failures": []
   }
 }
