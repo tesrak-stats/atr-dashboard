@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-17T04:55:40.333184",
+  "discovered_at": "2026-12-17T06:55:55.879689",
   "method": "three_phase_asset_discovery",
   "target_classes": [
     "crypto",
@@ -12,28 +12,28 @@
       "yf_symbol": "IWM",
       "asset_type": "traditional",
       "data_available": true,
-      "discovered_at": "2026-12-17T04:55:38.434554"
+      "discovered_at": "2026-12-17T06:55:54.219689"
     },
     "NVDA": {
       "ticker": "NVDA",
       "yf_symbol": "NVDA",
       "asset_type": "traditional",
       "data_available": true,
-      "discovered_at": "2026-12-17T04:55:38.975767"
+      "discovered_at": "2026-12-17T06:55:54.653858"
     },
     "QQQ": {
       "ticker": "QQQ",
       "yf_symbol": "QQQ",
       "asset_type": "traditional",
       "data_available": true,
-      "discovered_at": "2026-12-17T04:55:39.526469"
+      "discovered_at": "2026-12-17T06:55:55.105461"
     },
     "SPX": {
       "ticker": "SPX",
       "yf_symbol": "^GSPC",
       "asset_type": "traditional",
       "data_available": true,
-      "discovered_at": "2026-12-17T04:55:40.033031"
+      "discovered_at": "2026-12-17T06:55:55.579557"
     }
   }
 }
