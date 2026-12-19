@@ -1,8 +1,1 @@
-{
-  "discovered_at": "2026-12-19T05:57:25.886051",
-  "method": "three_phase_asset_discovery",
-  "target_classes": [
-    "crypto"
-  ],
-  "tickers": {}
-}
+{"tickers": {}}
